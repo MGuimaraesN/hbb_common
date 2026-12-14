@@ -100,7 +100,7 @@ lazy_static::lazy_static! {
     pub static ref APP_HOME_DIR: RwLock<String> = Default::default();
 }
 
-pub const LINK_DOCS_HOME: &str = "https://rustdesk.com/docs/en/";
+pub const LINK_DOCS_HOME: &str = "https://desk.foxxs.site/docs/";
 pub const LINK_DOCS_X11_REQUIRED: &str = "https://rustdesk.com/docs/en/manual/linux/#x11-required";
 
 lazy_static::lazy_static! {
@@ -3095,6 +3095,14 @@ mod tests {
     use super::{permanent_password::PERMANENT_PASSWORD_ENC_VERSION, *};
 
     static CONFIG_STATE_TEST_LOCK: Mutex<()> = Mutex::new(());
+
+    #[test]
+    fn general_help_opens_the_foxxdesk_setup_guide() {
+        assert_eq!(
+            HELPER_URL.get("rustdesk docs home").copied(),
+            Some("https://desk.foxxs.site/docs/")
+        );
+    }
 
     struct ConfigStateTestGuard {
         original_config: Config,

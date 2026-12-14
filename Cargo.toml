@@ -3,6 +3,9 @@ name = "hbb_common"
 version = "0.1.0"
 authors = ["open-trade <info@opentradesolutions.com>"]
 edition = "2018"
+description = "Shared configuration and transport for FoxxDesk by MGN Systems"
+homepage = "https://desk.foxxs.site"
+repository = "https://github.com/MGuimaraesN/hbb_common"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
